@@ -1,20 +1,20 @@
 There are 16 S-registers implemented.
 
-| Register | Description                                       | Default value  |
-|---------:|---------------------------------------------------|---------------:|
-|        0 | Rings to Auto-Answer                              | |
-|        1 | Ring Counter                                      | |
-|        2 | Escape Character                                  | |
-|        3 | Carriage Return Character                         | |
-|        4 | Line Feed Character                               | |
-|        5 | Backspace Character                               | |
-|        6 | Wait Time for Dial Tone                           | |
-|        7 | Wait Time for Carrier                             | |
-|        8 | Pause Time for Dial Delay Modifier                | |
-|        9 | Carrier Detect Response Time (tenths of a second) | |
-|       10 | Carrier Loss Disconnect Time (tenths of a second) | |
-|       11 | DTMF Tone Duration                                | |
-|       12 | Escape Prompt Delay                               | |
-|       13 | Reserved                                          | |
-|       14 | General Bit Mapped Options Status                 | |
-|       15 | Reserved                                          | |
+| Register | Description                                       | Default |
+|---------:|---------------------------------------------------|--------:|
+|        0 | Rings to Auto-Answer                              |       0 |
+|        1 | Ring Counter                                      |       0 |
+|        2 | Escape Character                                  |       + |
+|        3 | Carriage Return Character                         |      \r |
+|        4 | Line Feed Character                               |      \n |
+|        5 | Backspace Character                               |      \b |
+|        6 | Wait Time for Dial Tone                           |       2 |
+|        7 | Wait Time for Carrier                             |      50 |
+|        8 | Pause Time for Dial Delay Modifier                |       2 |
+|        9 | Carrier Detect Response Time (tenths of a second) |       6 |
+|       10 | Carrier Loss Disconnect Time (tenths of a second) |      14 |
+|       11 | DTMF Tone Duration                                |      95 |
+|       12 | Escape Prompt Delay                               |      50 |
+|       13 | Reserved                                          |       0 |
+|       14 | General Bit Mapped Options Status                 |       0 |
+|       15 | Reserved                                          |       0 |
