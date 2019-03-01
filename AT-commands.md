@@ -1,12 +1,13 @@
 * **ATA** Answer incomming call
 * **ATB** Select Communication Protocol
-** ATB15  set ITU V.21 modem type
-** ATB16  set Bell103 modem type
-* ATC Transmit carrier
-* ATC0  disable running TX carrier
-* ATC1  enable running TX carrier
-* ATD Call
-* ATDxnnn
+  * **ATB15**  set ITU V.21 modem type
+  * **ATB16**  set Bell103 modem type
+* **ATC** Transmit carrier
+  * **ATC0**  disable running TX carrier
+  * ********ATC1********  enable running TX carrier
+* **ATD** Call
+  * **ATDTnnn**  tone dialing, _nnn_ is the phone number
+  * **ATDPnnn**  pulse dialing, _nnn_ is phone number
 * ATE Set local command mode echo
 * ATE0  disable local character echo in command mode
 * ATE1  enable local character echo in command mode
