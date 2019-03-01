@@ -1,7 +1,7 @@
 There are 16 S-registers implemented.
 
 | Register | Description | Default value  |
-|----------|-------------|----------------|
+|---------:|-------------|----------------|
 |  0 | Rings to Auto-Answer | |
 |  1 | Ring Counter | |
 |  2 | Escape Character | |
