@@ -101,7 +101,7 @@
   * AT&Z=nnn   store phone number in position 0
   * AT&Zx=nnn  store phone number in position "x"
 
-* AT+FCLASS set the device for different modes (only data supported)
-  * AT+FCLASS?   show current device mode
-  * AT+FCLASS=?  list the supported device modes
-  * AT+FCLASS=0  set the device mode to data
+* **AT+FCLASS** set the device for different modes (only data supported)
+  * **AT+FCLASS?**   show current device mode
+  * **AT+FCLASS=?**  list the supported device modes
+  * **AT+FCLASS=0**  set the device mode to data
