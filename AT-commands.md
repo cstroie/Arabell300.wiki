@@ -57,33 +57,33 @@
 * **ATZ** MCU (and modem) reset
 
 ## Extended AT commands set
-* AT&A Reverse answering frequencies
-  * AT&A0  use receiving modem frequencies on answering
-  * AT&A1  use originating modem frequencies on answering
-* AT&C DCD Option
-  * AT&C0  always keep DCD on (consider RX carrier present)
-  * AT&C1  DCD follows RX carrier
-* AT&D DTR Option
-  * AT&D0  ignore DTR
-  * AT&D1  return to command mode after losing DTR
-  * AT&D2  hang up, turn off auto answer, return to command mode after losing DTR
-  * AT&D3  reset after losing DTR
-* AT&F Load factory defaults
-* AT&J Jack Type Selection (choose OCR2A or OCR2B)
-  * AT&J0  OCR2A primary, OCR2B secondary
-  * AT&J1  OCR2A secondary, OCR2B primary
-* AT&K Flow Control Selection
-  * AT&K0  disable flow control
-  * AT&K3  enables CTS/RTS hardware flow control
-  * AT&K4  enables XON/XOFF software flow control
-* AT&L Line Type Selection
-  * AT&L0  Selects PSTN (normal dialup)
-  * AT&L1  Selects leased line (no dial, no carrier detection)
-* AT&P Make/Break Ratio for Pulse Dialing
-  * AT&P0  Selects 39%-61% make/break ratio at 10 pulses per second (NA)
-  * AT&P1  Selects 33%-67% make/break ratio at 10 pulses per second (EU)
-  * AT&P2  Selects 39%-61% make/break ratio at 20 pulses per second (NA)
-  * AT&P3  Selects 33%-67% make/break ratio at 20 pulses per second (EU)
+* **AT&A** Reverse answering frequencies
+  * **AT&A0**  use receiving modem frequencies on answering
+  * **AT&A1**  use originating modem frequencies on answering
+* **AT&C** DCD Option
+  * **AT&C0**  always keep DCD on (consider RX carrier present)
+  * **AT&C1**  DCD follows RX carrier
+* **AT&D** DTR Option
+  * **AT&D0**  ignore DTR
+  * **AT&D1**  return to command mode after losing DTR
+  * **AT&D2**  hang up, turn off auto answer, return to command mode after losing DTR
+  * **AT&D3**  reset after losing DTR
+* **AT&F** Load factory defaults
+* **AT&J** Jack Type Selection (choose OCR2A or OCR2B)
+  * **AT&J0**  OCR2A primary, OCR2B secondary
+  * **AT&J1**  OCR2A secondary, OCR2B primary
+* **AT&K** Flow Control Selection
+  * **AT&K0**  disable flow control
+  * **AT&K3**  enables CTS/RTS hardware flow control
+  * **AT&K4**  enables XON/XOFF software flow control
+* **AT&L** Line Type Selection
+  * **AT&L0**  Selects PSTN (normal dialup)
+  * **AT&L1**  Selects leased line (no dial, no carrier detection)
+* **AT&P** Make/Break Ratio for Pulse Dialing
+  * **AT&P0**  Selects 39%-61% make/break ratio at 10 pulses per second (NA)
+  * **AT&P1**  Selects 33%-67% make/break ratio at 10 pulses per second (EU)
+  * **AT&P2**  Selects 39%-61% make/break ratio at 20 pulses per second (NA)
+  * **AT&P3**  Selects 33%-67% make/break ratio at 20 pulses per second (EU)
 * AT&R RTS/CTS Option Selection
   * AT&R0  ignore RTS
   * AT&R1  read RTS to control outgoing flow
