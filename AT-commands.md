@@ -1,7 +1,7 @@
-> Note: Pulse dialing is WiP.
+> **Note:** Pulse dialing is WiP.
 
 ## Basic AT commands
-* **ATA** Answer incomming call
+* **ATA** Answer incoming call
 * **ATB** Select Communication Protocol
   * **ATB15**  set ITU V.21 modem type
   * **ATB16**  set Bell103 modem type
@@ -18,8 +18,8 @@
   * **ATF0**  Half Duplex, modem echoes characters in data mode
   * **ATF1**  Full Duplex, modem does not echo characters in data mode
 * **ATH** Hook control
-  * **ATH0**  force line on hook (offline)
-  * **ATH1**  force line off hook (online)
+  * **ATH0**  force line on hook (off-line)
+  * **ATH1**  force line off hook (on-line)
 * **ATI** Show info
   * **ATI0**  device name and speed
   * **ATI1**  ROM checksum
@@ -79,7 +79,7 @@
   * **AT&K3**  enables CTS/RTS hardware flow control
   * **AT&K4**  enables XON/XOFF software flow control
 * **AT&L** Line Type Selection
-  * **AT&L0**  Selects PSTN (normal dialup)
+  * **AT&L0**  Selects PSTN (normal dial-up)
   * **AT&L1**  Selects leased line (no dial, no carrier detection)
 * **AT&P** Make/Break Ratio for Pulse Dialing
   * **AT&P0**  Selects 39%-61% make/break ratio at 10 pulses per second (NA)
