@@ -1,3 +1,4 @@
+# Basic AT commands
 * **ATA** Answer incomming call
 * **ATB** Select Communication Protocol
   * **ATB15**  set ITU V.21 modem type
@@ -55,6 +56,7 @@
   * ATX1  extended result codes: "CONNECT 300" and "NO CARRIER 00:00:00" (call time)
 * ATZ MCU (and modem) reset
 
+# Extended AT commands set
 * AT&A Reverse answering frequencies
   * AT&A0  use receiving modem frequencies on answering
   * AT&A1  use originating modem frequencies on answering
@@ -101,6 +103,7 @@
   * AT&Z=nnn   store phone number in position 0
   * AT&Zx=nnn  store phone number in position "x"
 
+# Forward-compatibility set
 * **AT+FCLASS** set the device for different modes (only data supported)
   * **AT+FCLASS?**   show current device mode
   * **AT+FCLASS=?**  list the supported device modes
