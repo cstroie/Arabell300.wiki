@@ -84,24 +84,23 @@
   * **AT&P1**  Selects 33%-67% make/break ratio at 10 pulses per second (EU)
   * **AT&P2**  Selects 39%-61% make/break ratio at 20 pulses per second (NA)
   * **AT&P3**  Selects 33%-67% make/break ratio at 20 pulses per second (EU)
-* AT&R RTS/CTS Option Selection
-  * AT&R0  ignore RTS
-  * AT&R1  read RTS to control outgoing flow
-* AT&S DSR Option Selection
-  * AT&S0  DSR line is always on, except when on-hook
-  * AT&S1  DSR line follows CD
-* AT&V Show the configuration
-* AT&V   show everything
-  * AT&V0  show current profile
-  * AT&V1  show stored profiles
-  * AT&V2  show stored phone numbers
-* AT&W Store the configuration
-  * AT&Wx  store the profile in position "x"
-* AT&Y Read the configuration
-  * AT&Yx  read the profile from position "x"
-* AT&Z Store Telephone Number
-  * AT&Z=nnn   store phone number in position 0
-  * AT&Zx=nnn  store phone number in position "x"
+* **AT&R** RTS/CTS Option Selection
+  * **AT&R0**  ignore RTS
+  * **AT&R1**  read RTS to control outgoing flow
+* **AT&S** DSR Option Selection
+  * **AT&S0**  DSR line is always on, except when on-hook
+  * **AT&S1**  DSR line follows CD
+* **AT&V** Show the configuration (everything)
+  * **AT&V0**  show current profile
+  * **AT&V1**  show stored profiles
+  * **AT&V2**  show stored phone numbers
+* **AT&W** Store the configuration
+  * **AT&Wx**  store the profile in position _x_
+* **AT&Y** Read the configuration
+  * **AT&Yx**  read the profile from position _x_
+* **AT&Z** Store Telephone Number
+  * **AT&Z=nnn**   store phone number _nnn_ in position 0
+  * **AT&Zx=nnn**  store phone number _nnn_ in position _x_
 
 ## Forward-compatibility set
 * **AT+FCLASS** set the device for different modes (only data supported)
