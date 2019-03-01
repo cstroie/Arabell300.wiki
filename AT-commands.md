@@ -1,7 +1,7 @@
-* ATA Answer incomming call
-* ATB Select Communication Protocol
-* ATB15  set ITU V.21 modem type
-* ATB16  set Bell103 modem type
+* **ATA** Answer incomming call
+* **ATB** Select Communication Protocol
+** ATB15  set ITU V.21 modem type
+** ATB16  set Bell103 modem type
 * ATC Transmit carrier
 * ATC0  disable running TX carrier
 * ATC1  enable running TX carrier
