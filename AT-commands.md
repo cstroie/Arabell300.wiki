@@ -27,36 +27,36 @@
   * **ATI5**  regional settings
   * **ATI6**  long device description
   * **ATI7**  manufacturer info
-* ATL Set speaker volume level
-  * ATL0  medium volume, -9dB
-  * ATL1  medium volume, -6dB
-  * ATL2  medium volume, -3dB
-  * ATL3  maximum volume, 0dB
-* ATM Speaker control
-  * ATM0  speaker always off
-  * ATM1  speaker on for TX
-  * ATM2  speaker on for RX
-  * ATM3  speaker on for both TX and RX
-* ATO Return to data mode
-  * ATO0  back to data mode, while in command mode
-  * ATO1  stay in command mode (nonsense)
-* ATP Pulse dialing
-* ATQ Quiet Mode
-  * ATQ0  modem returns result codes
-  * ATQ1  modem does not return result codes
-  * ATQ2  modem does not return result codes for ATA command
-* ATS Addresses An S-register
-  * ATSx=y  set value "y" in register "x"
-* ATT Tone dialing
-* ATV Verbose mode
-  * ATV0  send numeric codes
-  * ATV1  send text result codes (English)
-* ATX Select call progress method
-  * ATX0  basic result codes: "CONNECT" and "NO CARRIER"
-  * ATX1  extended result codes: "CONNECT 300" and "NO CARRIER 00:00:00" (call time)
-* ATZ MCU (and modem) reset
+* **ATL** Set speaker volume level
+  * **ATL0**  medium volume, -9dB
+  * **ATL1**  medium volume, -6dB
+  * **ATL2**  medium volume, -3dB
+  * **ATL3**  maximum volume, 0dB
+* **ATM** Speaker control
+  * **ATM0**  speaker always off
+  * **ATM1**  speaker on for TX
+  * **ATM2**  speaker on for RX
+  * **ATM3**  speaker on for both TX and RX
+* **ATO** Return to data mode
+  * **ATO0**  back to data mode, while in command mode
+  * **ATO1**  stay in command mode (nonsense)
+* **ATP** Use pulse dialing for the next call
+* **ATQ** Quiet Mode
+  * **ATQ0**  modem returns result codes
+  * **ATQ1**  modem does not return result codes
+  * **ATQ2**  modem does not return result codes for ATA command
+* **ATS** Addresses An S-register
+  * **ATSx=y**  set value _y_ in register _x_
+* **ATT** Use tone dialing for the next call
+* **ATV** Verbose mode
+  * **ATV0**  send numeric codes
+  * **ATV1**  send text result codes (English)
+* **ATX** Select call progress method
+  * **ATX0**  basic result codes: `CONNECT` and `NO CARRIER`
+  * **ATX1**  extended result codes: `CONNECT 300` and `NO CARRIER 00:00:00` (call time)
+* **ATZ** MCU (and modem) reset
 
-# Extended AT commands set
+## Extended AT commands set
 * AT&A Reverse answering frequencies
   * AT&A0  use receiving modem frequencies on answering
   * AT&A1  use originating modem frequencies on answering
@@ -103,7 +103,7 @@
   * AT&Z=nnn   store phone number in position 0
   * AT&Zx=nnn  store phone number in position "x"
 
-# Forward-compatibility set
+## Forward-compatibility set
 * **AT+FCLASS** set the device for different modes (only data supported)
   * **AT+FCLASS?**   show current device mode
   * **AT+FCLASS=?**  list the supported device modes
