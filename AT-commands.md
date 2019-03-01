@@ -1,3 +1,5 @@
+> Note: Pulse dialing is WiP.
+
 ## Basic AT commands
 * **ATA** Answer incomming call
 * **ATB** Select Communication Protocol
